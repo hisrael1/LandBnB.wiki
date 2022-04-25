@@ -41,15 +41,15 @@
 | ------------- | ------------- | ------------- |
 | id | int  | primary_key, not null, unique? |
 | host_id | int  | foreign_key, not null, unique?, indexed |
-| location  | string  | not_null, indexed, unique?(why would a loc be unique? Should this be multiple things to make search filtering easier? is it just a unique index? |
+| address  | string  | not_null, indexed, unique?(why would a loc be unique? Should this be multiple things to make search filtering easier? is it just a unique index? |
 | num_beds  | int | not_null |
 | max_num_guests  | int  | not_null |
 | description  | string (or text/body?) | not_null |
 | price | float (or int?) | 
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
-* Should I also have a check in and check out date? should I have a guest id? or is that already taken care of by the joins table?
-* index on `host_id` and `location` 
+* Should I also have a check in and check out date? should I have a guest id? or is that already taken care of by the joins table? Should I add city and state, or is address enough?
+* index on `host_id` and `address` 
 * `host_id` references `users`
 * belongs_to `host`
 
@@ -63,7 +63,7 @@
 | body | text | not_null |
 | cleanliness | int | not_null |
 | communication | int | not_null |
-| location | int | not_null |
+| address | string | not_null (Do I need this? Isn't this already joined?) |
 | check_in | int | not_null |
 | accuracy | int | not_null |
 | value | int | not_null |
