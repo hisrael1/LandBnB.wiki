@@ -9,12 +9,12 @@
 | session_token  | string  | not_null, unique, indexed |
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
-* index on email and maybe id, unique: true
-* index on first_name, last_name (refresh yourself on what this is doing?)
-* index on email, session_token, unique: true
-* has_many listings
-* has_many bookings
-* has_many reviews
+* index on `email` and maybe `id`, unique: true
+* index on `first_name`, `last_name` (refresh yourself on what this is doing?)
+* index on `email`, `session_token`, unique: true
+* has_many `listings`
+* has_many `bookings`
+* has_many `reviews`
 
 ## Bookings
 | Column Name  | Data Type | Details |
@@ -28,11 +28,11 @@
 | price  | float  | not_null |
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
-* index on guest_id, listing_id
-* guest_id references Users
-* listing_id references Listings
-* belongs_to user
-* belongs_to listing
+* index on `guest_id`, `listing_id`
+* `guest_id` references `Users`
+* `listing_id` references `Listings`
+* belongs_to `user`
+* belongs_to `listing`
 
 
 ## Listings
@@ -48,9 +48,9 @@
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
 * Should I also have a check in and check out date? should I have a guest id? or is that already taken care of by the joins table?
-* index on host_id and location 
-* host_id references users
-* belongs_to_host
+* index on `host_id` and `location` 
+* `host_id` references `users`
+* belongs_to `host`
 
 ## Reviews 
 | column name | data type | details |
@@ -68,9 +68,9 @@
 | value | int | not_null |
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
-* index on listing_id, guest_id
-* listing_id references listings
-* guest_id references guests
-* belongs_to guest
-* belongs_to listing
+* index on `listing_id`, `guest_id`
+* `listing_id` references `listings`
+* `guest_id` references `guests`
+* belongs_to `guest`
+* belongs_to `listing`
 
