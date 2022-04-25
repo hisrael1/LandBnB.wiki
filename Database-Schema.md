@@ -28,6 +28,7 @@
 | price  | float  | not_null |
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
+* can I omit price since I already have an association with listings?
 * index on `guest_id`, `listing_id`
 * `guest_id` references `Users`
 * `listing_id` references `Listings`
