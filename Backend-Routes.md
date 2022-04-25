@@ -29,6 +29,14 @@
 * `PATCH` `/api/listings/:id` update a new listing (host only)
 * `DELETE` `/api/listings/:id` delete an existing listings (host only)
 * Should I also create backend routes for search terms, check in/out dates, and num guests, or could I take care of that on the front end?
+***
+## Reviews
+Theres no way to do this on the frontend right? Do I need to nest this?
+* `GET` `/api/listings/:id/reviews`
+* `GET` `/api/listings/:id/reviews/:id`
+* `POST` `/api/listings/:id/reviews/:id`
+* `DELETE` `/api/listings/:id/reviews/:id`
+* `PATCH` `/api/listings/:id/reviews/:id` (feel free to tack this on later)
 
 
 * How to determine what should be front end routes vs backend routes?
