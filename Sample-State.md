@@ -1,4 +1,4 @@
-{
+`{
   entities: {
     users: {
       1: {
@@ -62,4 +62,4 @@
     loading: true/false,
     modal: true/false
   }
-}
+}`
