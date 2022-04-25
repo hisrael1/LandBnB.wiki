@@ -66,7 +66,7 @@
 | cleanliness | int | not_null |
 | communication | int | not_null |
 | address | string | not_null (Do I need this? Isn't this already joined?) |
-| check_in | int | not_null |
+| check_in_date | datetime | not_null |
 | accuracy | int | not_null |
 | value | int | not_null |
 | created_at  | datetime  | not_null |
