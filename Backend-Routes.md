@@ -15,11 +15,11 @@
 
 ***
 ## Bookings
-* WONT I NEED TO RETURN ALL THE BOOKINGS FOR A SPECIFIC USER? WILL I NEED TO NEST USERS AND BOOKINGS SOMEHOW? (I think I could prob do this in frontend routes since I have associations already.
 * `GET` `/api/bookings/:id` returns a specific booking 
 * `POST` `/api/bookings/` create a booking
 * `PATCH` `/api/bookings/:id` update a booking (maybe tack this on later?)
 * `DELETE` `/api/bookings/:id` delete a specific booking
+* Will I need to return all the bookings for a specific user by nesting users and bookings or can I take care of this on the front end?
 
 ***
 ## Listings 
