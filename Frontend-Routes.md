@@ -28,6 +28,7 @@
     * `BookingForm`
     * `CalendarComponent`
     * `ReviewComponent`
+* `/users/:id/`
 
 
 
