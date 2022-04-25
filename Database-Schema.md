@@ -61,7 +61,7 @@
 | id | int  | primary_key, not null, unique? |
 | listing_id | int  | foreign_key, not null, indexed, unique? |
 | guest_id | int  | foreign_key, not null, indexed, unique? |
-| rating | float | not_null |
+| rating | int | not_null |
 | body | text | not_null |
 | cleanliness | int | not_null |
 | communication | int | not_null |
