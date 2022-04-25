@@ -71,6 +71,7 @@
 | value | int | not_null |
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
+* can I omit check-in since I have relations? I should really review how to determine whether or not to make backend routes for things.
 * index on `listing_id`, `guest_id`
 * `listing_id` references `listings`
 * `guest_id` references `guests`
