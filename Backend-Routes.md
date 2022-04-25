@@ -32,11 +32,11 @@
 ***
 ## Reviews
 Theres no way to do this on the frontend right? Do I need to nest this?
-* `GET` `/api/listings/:id/reviews`
-* `GET` `/api/listings/:id/reviews/:id`
-* `POST` `/api/listings/:id/reviews/:id`
-* `DELETE` `/api/listings/:id/reviews/:id`
-* `PATCH` `/api/listings/:id/reviews/:id` (feel free to tack this on later)
+* `GET` `/api/listings/:id/reviews` list all the reviews for a specific listing
+* `GET` `/api/listings/:id/reviews/:id` show a specific review 
+* `POST` `/api/listings/:id/reviews` create a new review (guest only)
+* `DELETE` `/api/listings/:id/reviews/:id` delete a review (guest only) 
+* `PATCH` `/api/listings/:id/reviews/:id` (guest only) (feel free to tack this on later)
 
 
 * How to determine what should be front end routes vs backend routes?
