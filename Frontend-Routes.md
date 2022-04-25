@@ -10,11 +10,24 @@
         * `CheckoutComponent`
         * `GuestsComponent`
 * `/listings/:city`
+    * NavBar
+        * `ProfileMenu`
     * `SearchFilterComponent`
     * `MapComponent`
     * `ListingIndex`
         * `ListingIndexItem`
             * `ListingPhotosIndex`
                 * `ListingPhotosIndexItem`
+* `/listings/:id/` (should I have show in here?)
+    * `NavBar`
+        * `ProfileMenu`
+    * `MapComponent`
+        * `ListingIndexItem`
+            * `ListingPhotosIndex`
+                * `ListingPhotosIndexItem`
+    * `BookingForm`
+    * `CalendarComponent`
+    * `ReviewComponent`
+
 
 
