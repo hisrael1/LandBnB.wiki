@@ -29,3 +29,6 @@
 * `PATCH` `/api/listings/:id` update a new listing (host only)
 * `DELETE` `/api/listings/:id` delete an existing listings (host only)
 * Should I also create backend routes for search terms, check in/out dates, and num guests, or could I take care of that on the front end?
+
+
+* How to determine what should be front end routes vs backend routes?
