@@ -67,7 +67,7 @@
 | communication | int | not_null |
 | address | string | not_null (Do I need this? Isn't this already joined?) |
 | check_in_date | datetime | not_null |
-| accuracy | int | not_null |
+| accuracy | int | not_null (What even is accuracy referring to?|
 | value | int | not_null |
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
