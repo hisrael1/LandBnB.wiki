@@ -29,6 +29,13 @@
     * `CalendarComponent`
     * `ReviewComponent`
 * `/users/:id/`
+    * `NavBar`
+        * `ProfileMenu`
+    * `UserProfileComponent` (does this contain listings or do I need to include this seperately?)
+* `/users/:id/(edit. should I have "edit" in the url or can I just leave it as /users/:id/`)
+    *  
+
+
 
 
 
