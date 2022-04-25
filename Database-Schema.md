@@ -20,8 +20,8 @@
 | Column Name  | Data Type | Details |
 | ------------- | ------------- | ------------- |
 | id | int  | primary_key, not null |
-| start_date  | datetime  | not_null |
-| end_date  | datetime | not_null |
+| check_in_date  | datetime  | not_null |
+| check_out_date  | datetime | not_null |
 | num_guests  | int  | not_null |
 | guest_id  | string  | not_null, indexed, unique?, foreign_key |
 | listing_id  | string  | not_null, indexed, unique?, foreign_key |
