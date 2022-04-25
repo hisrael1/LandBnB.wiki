@@ -48,7 +48,9 @@
 | price | float (or int?) | 
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
-* Should I also have a check in and check out date? should I have a guest id? or is that already taken care of by the joins table? Should I add city and state, or is address enough?
+* Should I also have a check in and check out date? should I have a guest id? or is that already taken care of by the joins table? 
+* Should I add city and state, or is address enough?
+* Do I need an available days section?
 * index on `host_id` and `address` 
 * `host_id` references `users`
 * belongs_to `host`
