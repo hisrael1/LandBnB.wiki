@@ -43,10 +43,11 @@
 
 ***
 ### BONUS
+
 * Search by city:
     * Users will be able to use the map to select listings and their details.
+* Better filters for listings
 * I'm flexible option: 
     * Search by check-in, check-out, and number of guests.
-* Better filters for listings
 * Profile customization: 
     * Users can add a profile picture and bio upon signup and update while logged in.
