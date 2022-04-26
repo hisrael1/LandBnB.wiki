@@ -28,17 +28,15 @@
 * `GET` `/api/listings/:id` returns a specific listing
 * `GET` `/api/listings/:keyWord` returns listings containing the keyword or similar keywords
 * `GET` `/api/listings/:check_in_date` returns listings available on this specific date
-* `GET` `/api/listings/:check_in_date/check_out_date` returns listings available on these specific dates
+* `GET` `/api/listings/:check_in_date/:check_out_date` returns listings available on these specific dates
 * `GET` `/api/listings/:num_guests` returns listings that can handle that amount of guests
 * `POST` `/api/listings/:id` create a new listing (host only)
 * `PATCH` `/api/listings/:id` update a new listing (host only)
 * `DELETE` `/api/listings/:id` delete an existing listings (host only)
-* Should I also create backend routes for search terms, check in/out dates, and num guests, or could I take care of that on the front end?
 ***
 ## Reviews
-Theres no way to do this on the frontend right? Do I need to nest this?
 * `GET` `/api/listings/:id/reviews` list all the reviews for a specific listing
-* `GET` `/api/listings/:id/reviews/:id` show a specific review 
-* `POST` `/api/listings/:id/reviews` create a new review (guest only)
-* `DELETE` `/api/listings/:id/reviews/:id` delete a review (guest only) 
-* `PATCH` `/api/listings/:id/reviews/:id` (guest only) (feel free to tack this on later)
+* `GET` `/api/reviews/:id` show a specific review 
+* `POST` `/api/reviews` create a new review (guest only)
+* `DELETE` `/api/reviews/:id` delete a review (guest only) 
+* `PATCH` `/api/reviews/:id` (guest only) (feel free to tack this on later)
