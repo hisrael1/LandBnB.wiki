@@ -3,8 +3,8 @@
 | ------------- | ------------- | ------------- |
 | `id` | int  | primary_key, not null |
 | `email`  | string  | not_null, unique, indexed |
-| `first_name`  | string  | not_null |
-| `last_name`  | string  | not_null |
+| `first_name`  | string  | not_null, indexed |
+| `last_name`  | string  | not_null, indexed |
 | `password_digest`  | string  | not_null |
 | `session_token`  | string  | not_null, unique, indexed |
 | `created_at`  | datetime  | not_null |
