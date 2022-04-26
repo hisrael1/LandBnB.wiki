@@ -32,13 +32,17 @@
     * `NavBar`
         * `ProfileMenu`
     * `UserProfileComponent` (does this contain listings or do I need to include this seperately?)
-* `/users/:id/(edit. should I have "edit" in the url or can I just leave it as /users/:id/`)
+* `/users/:id/edit
     * `NavBar`
         * `ProfileMenu`
     * `EditProfilePhotoForm`
 * `/users/:id/bookings`
     * `UserBookingsIndex`
         * `UserBookingsShowIndex`
+            * `UserBookingsShowIndexItem`
+* `/users/:id/listings`
+    * `UserListingsIndex`
+        * `UserListingsShowIndex`
             * `UserBookingsShowIndexItem`
 * `/bookings`
     * `NavBar`
