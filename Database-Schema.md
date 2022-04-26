@@ -19,16 +19,15 @@
 ## Bookings
 | Column Name  | Data Type | Details |
 | ------------- | ------------- | ------------- |
-| id | int  | primary_key, not null |
-| check_in_date  | datetime  | not_null |
-| check_out_date  | datetime | not_null |
-| num_guests  | int  | not_null |
-| guest_id  | string  | not_null, indexed, unique?, foreign_key |
-| listing_id  | string  | not_null, indexed, unique?, foreign_key |
-| price  | float  | not_null |
-| created_at  | datetime  | not_null |
-| updated_at  | datetime | not_null |
-* can I omit price since I already have an association with listings?
+| `id` | int  | primary_key, not null |
+| `check_in_date`  | datetime  | not_null |
+| `check_out_date`  | datetime | not_null |
+| `num_guests`  | int  | not_null |
+| `guest_id`  | string  | not_null, indexed, foreign_key |
+| `listing_id`  | string  | not_null, indexed, foreign_key |
+| `price`  | float  | not_null |
+| `created_at`  | datetime  | not_null |
+| `updated_at`  | datetime | not_null |
 * index on `guest_id`, `listing_id`
 * `guest_id` references `Users`
 * `listing_id` references `Listings`
