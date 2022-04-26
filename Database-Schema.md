@@ -54,20 +54,17 @@
 ## Reviews 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-| id | int  | primary_key, not null, unique? |
-| listing_id | int  | foreign_key, not null, indexed, unique? |
-| guest_id | int  | foreign_key, not null, indexed, unique? |
+| id | int  | primary_key, not null |
+| listing_id | int  | foreign_key, not null, indexed, unique |
+| guest_id | int  | foreign_key, not null, indexed, unique |
 | rating | int | not_null |
-| body | text | not_null |
+| body | string | not_null |
 | cleanliness | int | not_null |
 | communication | int | not_null |
-| address | string | not_null (Do I need this? Isn't this already joined?) |
-| check_in_date | datetime | not_null |
-| accuracy | int | not_null (What even is accuracy referring to?|
+| accuracy | int | not_null |
 | value | int | not_null |
 | created_at  | datetime  | not_null |
 | updated_at  | datetime | not_null |
-* can I omit check-in since I have relations? I should really review how to determine whether or not to make backend routes for things.
 * index on `listing_id`, `guest_id`
 * `listing_id` references `listings`
 * `guest_id` references `guests`
