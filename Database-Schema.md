@@ -54,17 +54,17 @@
 ## Reviews 
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-| id | int  | primary_key, not null |
-| listing_id | int  | foreign_key, not null, indexed, unique |
-| guest_id | int  | foreign_key, not null, indexed, unique |
-| rating | int | not_null |
-| body | string | not_null |
-| cleanliness | int | not_null |
-| communication | int | not_null |
-| accuracy | int | not_null |
-| value | int | not_null |
-| created_at  | datetime  | not_null |
-| updated_at  | datetime | not_null |
+| `id` | int  | primary_key, not null |
+| `listing_id` | int  | foreign_key, not null, indexed, unique |
+| `guest_id` | int  | foreign_key, not null, indexed, unique |
+| `rating` | int | not_null |
+| `body` | string | not_null |
+| `cleanliness` | int | not_null |
+| `communication` | int | not_null |
+| `accuracy` | int | not_null |
+| `value` | int | not_null |
+| `created_at`  | datetime  | not_null |
+| `updated_at`  | datetime | not_null |
 * index on `listing_id`, `guest_id`
 * `listing_id` references `listings`
 * `guest_id` references `guests`
