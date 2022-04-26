@@ -18,20 +18,20 @@
         * `ListingIndexItem`
             * `ListingPhotosIndex`
                 * `ListingPhotosIndexItem`
-* `/listings/:id/` (should I have show in here?)
+* `/listings/:id/` (should I have the word show in here?)
     * `NavBar`
         * `ProfileMenu`
     * `MapComponent`
-        * `ListingIndexItem`
-            * `ListingPhotosIndex`
-                * `ListingPhotosIndexItem`
+    * `ListingIndexItem`
+        * `ListingPhotosIndex`
+            * `ListingPhotosIndexItem`
     * `BookingForm`
     * `CalendarComponent`
     * `ReviewComponent`
 * `/users/:id/`
     * `NavBar`
         * `ProfileMenu`
-    * `UserProfileComponent` (does this contain listings or do I need to include this seperately?)
+    * `UserProfileComponent` (I plan to include listings inside this component.)
 * `/users/:id/edit
     * `NavBar`
         * `ProfileMenu`
