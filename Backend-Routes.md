@@ -15,16 +15,18 @@
 
 ***
 ## Bookings
-* `GET` `/api/bookings/:id` returns a specific booking 
-* `POST` `/api/bookings/` create a booking
-* `PATCH` `/api/bookings/:id` update a booking (maybe tack this on later?)
-* `DELETE` `/api/bookings/:id` delete a specific booking
-* Will I need to return all the bookings for a specific user by nesting users and bookings or can I take care of this on the front end?
+* `GET` `/api/users/:id/bookings/` return all of a users specific bookings
+* `GET` `/api/users/:id/bookings/:id` returns a specific booking of a particular user
+* `POST` `/api/users/:id/bookings/` creates a booking for a particular user
+* `PATCH` `/api/users/:id/bookings/:id` update a booking (maybe tack this on later?) for a particular user
+* `DELETE` `/api/users/:id/bookings/:id` delete a specific booking for a particular user
+(Did I do this right?)
 
 ***
 ## Listings 
 * `GET` `/api/listings` returns all listings filtered by a specific criteria
 * `GET` `/api/listings/:id` returns a specific listing
+
 * `POST` `/api/listings/:id` create a new listing (host only)
 * `PATCH` `/api/listings/:id` update a new listing (host only)
 * `DELETE` `/api/listings/:id` delete an existing listings (host only)
