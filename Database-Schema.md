@@ -38,18 +38,15 @@
 ## Listings
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
-| id | int  | primary_key, not null, unique? |
-| host_id | int  | foreign_key, not null, unique?, indexed |
-| address  | string  | not_null, indexed, unique?(why would a loc be unique? Should this be multiple things to make search filtering easier? is it just a unique index? |
-| num_beds  | int | not_null |
-| max_num_guests  | int  | not_null |
-| description  | string (or text/body?) | not_null |
-| price | float (or int?) | 
-| created_at  | datetime  | not_null |
-| updated_at  | datetime | not_null |
-* Should I also have a check in and check out date? should I have a guest id? or is that already taken care of by the joins table? 
-* Should I add city and state, or is address enough?
-* Do I need an available days section?
+| `id` | int  | primary_key, not null |
+| `host_id` | int  | foreign_key, not null, indexed |
+| `address`  | string  | not_null, indexed |
+| `num_beds`  | int | not_null |
+| `max_num_guests`  | int  | not_null |
+| `description`  | string | not_null |
+| `price` | float | 
+| `created_at`  | datetime  | not_null |
+| `updated_at`  | datetime | not_null |
 * index on `host_id` and `address` 
 * `host_id` references `users`
 * belongs_to `host`
