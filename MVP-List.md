@@ -9,7 +9,6 @@
 * Landing page will contain a form where user can login or create a new account.
 * Corresponding error messages when invalid fields are put in
 * Demo button that bypasses login/signup when clicked and allows full access to the site
-* Users can add a profile picture and bio upon signup and update while logged in.
 
 ***
 
@@ -20,14 +19,14 @@
 
 ***
 
-### 4. Booking (CRD / 2 days)
+### 4. Booking (CRUD / 2 days)
 
 * Properties can be booked by one user for each available date
-* Bookings can be canceled.
+* Bookings can be updated and canceled.
 
 ***
 
-### 5. Reviews (2 days)
+### 5. Reviews (CRUD 2 days)
 * Users can leave ratings and reviews for properties they have stayed at through a form.
 * Reviews and ratings can be updated.
 * Reviews and ratings are visible for every listing.
@@ -44,5 +43,10 @@
 
 ***
 ### BONUS
-* I'm flexible option
+* Search by city:
+    * Users will be able to use the map to select listings and their details.
+* I'm flexible option: 
+    * Search by check-in, check-out, and number of guests.
 * Better filters for listings
+* Profile customization: 
+    * Users can add a profile picture and bio upon signup and update while logged in.
