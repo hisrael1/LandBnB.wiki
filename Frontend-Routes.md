@@ -74,6 +74,8 @@ Frontend Routes:
                 * When logged out, only show `log in` / `sign up` / `demo`
                     * (worry abt this later) When logged in, show notifications, trips, host your home, account profile, and logout
     * Is there anything else I'm missing for the splash page? 
+    * How do I deal with images? Do I just toss all these components into a container called splash where I can just write html and style it with css in assets?
+    * What about all the other things that come after such as the four cities? Do I need to make a component for that? How would I know if I need to make a component for that?
                 
 
 
