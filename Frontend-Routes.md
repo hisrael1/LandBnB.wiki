@@ -63,7 +63,17 @@ Frontend Routes:
 `/`
 * SplashPage
     * `SearchBar`
+        * `LocationComponent`
+        * `CheckinComponent`
+        * `CheckoutComponent`
+        * `GuestsComponent`
     * `NavBar`
+        * `ProfileMenu`
+            * `ProfileMenuIndex`
+                * `ProfileMenuIndexItem`
+        * `ProfileMenu`
+            * When logged in, show notifications, trips, host your home, account profile, and logout
+            * When logged out, only show sign in / sign up / demo
 
 
 
