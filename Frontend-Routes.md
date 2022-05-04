@@ -70,10 +70,10 @@ Frontend Routes:
     * `NavBar`
         * `ProfileMenu`
             * `ProfileMenuIndex`
-                * `ProfileMenuIndexItem`
-        * `ProfileMenu`
-            * When logged in, show notifications, trips, host your home, account profile, and logout
-            * When logged out, only show sign in / sign up / demo
+                * `ProfileMenuIndexItem (`log in`, `sign up`, `host your home`
+                * When logged out, only show `log in` / `sign up` / `demo`
+                    * (worry abt this later) When logged in, show notifications, trips, host your home, account profile, and logout
+                
 
 
 
