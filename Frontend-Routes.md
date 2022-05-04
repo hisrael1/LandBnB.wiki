@@ -70,8 +70,8 @@ Frontend Routes:
     * `NavBar`
         * `ProfileMenu`
             * `ProfileMenuIndex`
-                * `ProfileMenuIndexItem` (`log in`, `sign up`, `host your home`
-                * When logged out, only show `log in` / `sign up` / `demo`
+                * `ProfileMenuIndexItem`
+                * When logged out, only show `log in` / `sign up` / `demo` (are these components or will they just be a part of the index items?) 
                     * (worry abt this later) When logged in, show notifications, trips, host your home, account profile, and logout
     * Is there anything else I'm missing for the splash page? 
     * How do I deal with images? Do I just toss all these components into a container called splash where I can just write html and style it with css in assets?
