@@ -48,3 +48,35 @@
     * `NavBar`
     * `BookingsIndex`
         * `BookingIndexItem`
+_______________________________________________________________________________________
+
+Frontend Organization
+
+* `Root`
+    * `App`
+        * `NavBar`
+        * `SearchBar`
+        * `MainComponent`
+        * `Footer`
+
+Frontend Routes: 
+`/`
+* SplashPage
+    * `SearchBar`
+    * `NavBar`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
