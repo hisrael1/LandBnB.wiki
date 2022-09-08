@@ -42,6 +42,7 @@
 | `host_id` | int  | foreign_key, not null, indexed |
 | `address`  | string  | not_null, indexed |
 | `num_beds`  | int | not_null |
+| `num_baths`  | int | not_null |
 | `max_num_guests`  | int  | not_null |
 | `description`  | string | not_null |
 | `price` | float | not_null |
