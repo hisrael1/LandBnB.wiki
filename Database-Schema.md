@@ -49,7 +49,6 @@
 | `num_beds`  | int | not_null |
 | `num_baths`  | int | not_null |
 | `max_num_guests`  | int  | not_null |
-| `description`  | string | not_null |
 | `price_per_night` | float | not_null |
 | `created_at`  | datetime  | not_null |
 | `updated_at`  | datetime | not_null |
