@@ -39,9 +39,9 @@
 | column name | data type | details |
 | ------------- | ------------- | ------------- |
 | `id` | int  | primary_key, not null |
-| `host_id` | int  | foreign_key, not null, indexed |
 | `title` | string  | not null |
 | `description` | text  | not null |
+| `host_id` | int  | foreign_key, not null, indexed |
 | `address`  | string  | not_null, unique, indexed |
 | `city`  | string  | not_null |
 | `state`  | string  | not_null |
