@@ -40,15 +40,21 @@
 | ------------- | ------------- | ------------- |
 | `id` | int  | primary_key, not null |
 | `host_id` | int  | foreign_key, not null, indexed |
+| `title` | string  | not null |
+| `description` | text  | not null |
 | `address`  | string  | not_null, unique, indexed |
+| `city`  | string  | not_null |
+| `state`  | string  | not_null |
+| `zipcode`  | int  | not_null |
 | `num_beds`  | int | not_null |
 | `num_baths`  | int | not_null |
 | `max_num_guests`  | int  | not_null |
 | `description`  | string | not_null |
-| `price` | float | not_null |
+| `price_per_night` | float | not_null |
 | `created_at`  | datetime  | not_null |
 | `updated_at`  | datetime | not_null |
-* index on `host_id` and `address` 
+* index on `host_id`
+* index on `address` 
 * `host_id` references `users`
 * belongs_to `host`
 
