@@ -40,7 +40,7 @@
 | ------------- | ------------- | ------------- |
 | `id` | int  | primary_key, not null |
 | `host_id` | int  | foreign_key, not null, indexed |
-| `address`  | string  | not_null, indexed |
+| `address`  | string  | not_null, unique, indexed |
 | `num_beds`  | int | not_null |
 | `num_baths`  | int | not_null |
 | `max_num_guests`  | int  | not_null |
