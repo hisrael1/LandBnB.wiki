@@ -1,6 +1,6 @@
 Welcome to the LandBnB wiki! LandBnB is an AirBnB clone - an online global marketplace for renting out residential properties.
 
-Check out the live site here [Landbnb](https://www.google.com/search?q=recursion)
+Check out the live site here [Landbnb](https://landbnb-us.herokuapp.com/#/)
 
 * [MVP List](https://github.com/hisrael1/LandBnB/wiki/MVP-List)
 * [Database Schema](https://github.com/hisrael1/LandBnB/wiki/Database-Schema)
